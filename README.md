@@ -8,7 +8,7 @@ This is an **early-stage prototype** currently in active development. Features, 
 
 ## 🤝 Contributing & Collaboration
 
-We welcome contributions and collaboration! If you'd like to help improve Widow-Crash:
+We welcome contributions and collaboration! If you'd like to help improve The-Latrodectus:
 
 1. **Fork this repository** and create a feature branch
 2. **Submit pull requests** with your improvements
